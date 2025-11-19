@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Listar Usuarios</title>
+</head>
+<body>
+<h1>Usuarios</h1>
+<ul>
+{% for codigo, nombre in usuarios %}
+<li>{{ nombre }} - <a href="/eliminar/{{ codigo }}">Eliminar</a></li>
+{% endfor %}
+</ul>
+<a href="/">Volver al menú</a>
+</body>
+</html>
